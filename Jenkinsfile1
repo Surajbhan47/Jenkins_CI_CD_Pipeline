@@ -1,0 +1,30 @@
+pipeline{
+    agent any
+    stages{
+        stage("Stage_1"){
+            steps{
+                echo "This is from stage 1"
+            }
+        }
+        stage("Stage_2"){
+            steps{
+                echo "This is from stage 2"
+            }
+        }
+        stage("Stage_3"){
+            steps{
+                echo "This is from Stage 3"
+            }
+        }
+        stage("Stage_4"){
+            steps{
+                echo "This is from the stage 4"
+            }
+        }
+        stage("Stage_5"){
+            steps{
+                echo "This is from the stage 5"
+            }
+        }
+    }
+}

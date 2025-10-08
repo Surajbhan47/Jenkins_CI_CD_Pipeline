@@ -1,0 +1,27 @@
+pipeline{
+    agent any
+
+    parameters{
+        string(defaultValue: "Test", description: "Where to deploy the Application", name: "deployEnv")
+        choice(choices:["EU-West-2A", "EU-West-2B", "EU-West-2C"], description: "Option the deploy", name: "testEnv")
+        booleanParam(defaultValue: false, description: "Confirm Deployment", name: "Confirm_Deployement")
+    }
+
+    stages{
+        stage("Set_location"){
+            steps{
+                echo "Location param is set to: ${params.deployEnv}"
+            }
+        }
+        stage("Deploy_Env"){
+            steps{
+                echo "Test_Env is set to: ${params.testEnv}"
+            }
+        }
+        stage("Deploy_confirmation"){
+            steps{
+                echo "Boolean is set to: ${params.Confirm_Deployement}"
+            }
+        }
+    }
+}

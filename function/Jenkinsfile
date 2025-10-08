@@ -1,0 +1,21 @@
+pipeline{
+    agent any
+
+    stages{
+        stage("Demo"){
+            steps{
+
+                myFunc("Hello from my demo stage!")
+
+            }
+        }
+    }
+}
+
+
+def myFunc(String myText){
+
+    echo "myTest is set to: ${myText}"
+
+}
+

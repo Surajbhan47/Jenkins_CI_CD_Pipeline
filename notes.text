@@ -1,0 +1,18 @@
+//If i want to Build a job from a job needs to add below stage with build_name in signle quote
+/* 
+stage("Build Remote"){
+    steps{
+        build 'Build_Job_name'
+    }
+}
+*/
+
+// or if want to paas the parameters with job
+
+/* 
+stage("Build Remote"){
+    steps{
+        build job 'Build_Job_name' , parameters: [[$class: 'BooleanParameteValue', name:'myBoolean', value: true]]
+    }
+}
+*/
